@@ -1,0 +1,11 @@
+[33mΓ¥»[39m Building...
+[32mΓ£ö[39m Building...
+Application bundle generation failed. [7.576 seconds] - 2026-02-12T08:55:02.310Z
+
+X [ERROR] TS2305: Module '"lucide-angular"' has no exported member 'provideLucideIcons'. [plugin angular-compiler]
+
+    src/app/app.config.ts:5:9:
+      5 Γöé import { provideLucideIcons, Sparkles, Moon, Sun, UserCircle, Uploa...
+        Γò╡          ~~~~~~~~~~~~~~~~~~
+
+

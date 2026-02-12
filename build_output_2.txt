@@ -1,0 +1,138 @@
+[33mΓ¥»[39m Building...
+[32mΓ£ö[39m Building...
+[1mInitial chunk files[22m  [2m | [22m[1mNames[22m                  [2m | [22m [1mRaw size[22m[2m | [22m[1mEstimated transfer size[22m
+[32mchunk-CB5WM2GY.js[39m    [2m | [22m[2m-[22m                      [2m | [22m[36m310.92 kB[39m[2m | [22m               [36m84.51 kB[39m
+[32mstyles-4YGW3YID.css[39m  [2m | [22m[2mstyles[22m                 [2m | [22m[36m110.55 kB[39m[2m | [22m                [36m9.86 kB[39m
+[32mmain-IFSTIZDT.js[39m     [2m | [22m[2mmain[22m                   [2m | [22m [36m68.18 kB[39m[2m | [22m               [36m18.54 kB[39m
+[32mpolyfills-6ISPNSXF.js[39m[2m | [22m[2mpolyfills[22m              [2m | [22m [36m35.68 kB[39m[2m | [22m               [36m11.57 kB[39m
+[32mchunk-3DP3DWDW.js[39m    [2m | [22m[2m-[22m                      [2m | [22m [36m17.10 kB[39m[2m | [22m                [36m4.17 kB[39m
+[32mchunk-KAWQVD33.js[39m    [2m | [22m[2m-[22m                      [2m | [22m  [36m2.01 kB[39m[2m | [22m              [36m874 bytes[39m
+[32mchunk-AT6N7EQX.js[39m    [2m | [22m[2m-[22m                      [2m | [22m  [36m1.99 kB[39m[2m | [22m              [36m635 bytes[39m
+
+[1m [22m                    [2m | [22m[1mInitial total[22m          [2m | [22m[1m[93m546.43 kB[39m[22m[2m | [22m              [1m130.16 kB[22m
+
+[1mLazy chunk files[22m     [2m | [22m[1mNames[22m                  [2m | [22m [1mRaw size[22m[2m | [22m[1mEstimated transfer size[22m
+[32mchunk-YTMBTQMI.js[39m    [2m | [22m[2mdashboard-component[22m    [2m | [22m[36m661.90 kB[39m[2m | [22m              [36m185.16 kB[39m
+[32mchunk-4MRP5NZK.js[39m    [2m | [22m[2mresume-upload-component[22m[2m | [22m[36m231.19 kB[39m[2m | [22m               [36m43.44 kB[39m
+[32mchunk-MP72ADUV.js[39m    [2m | [22m[2m-[22m                      [2m | [22m[36m202.86 kB[39m[2m | [22m               [36m38.47 kB[39m
+[32mchunk-44Q2C3NH.js[39m    [2m | [22m[2mindex-es[22m               [2m | [22m[36m158.78 kB[39m[2m | [22m               [36m46.80 kB[39m
+[32mchunk-MR7OGCUS.js[39m    [2m | [22m[2mpurify-es[22m              [2m | [22m [36m22.39 kB[39m[2m | [22m                [36m7.74 kB[39m
+[32mchunk-F2POOL5Q.js[39m    [2m | [22m[2mlanding-page-component[22m [2m | [22m [36m10.45 kB[39m[2m | [22m                [36m2.85 kB[39m
+[32mchunk-FK6H3RFT.js[39m    [2m | [22m[2m-[22m                      [2m | [22m[36m272 bytes[39m[2m | [22m              [36m272 bytes[39m
+[32mchunk-D23RYY6P.js[39m    [2m | [22m[2mhtml2canvas[22m            [2m | [22m [36m83 bytes[39m[2m | [22m               [36m83 bytes[39m
+
+Application bundle generation complete. [5.233 seconds] - 2026-02-12T09:23:35.932Z
+
+Γû▓ [WARNING] bundle initial exceeded maximum budget. Budget 500.00 kB was not met by 46.43 kB with a total of 546.43 kB.
+
+
+Γû▓ [WARNING] angular:styles/component:css;ca44270c6b0713cfde6031cab5dddcfdd08d55ef7fb8a87b96c75076af17bd1b;D:/Ai-Powered Resume Optimizer/src/app/features/landing-page/landing-page.component.ts exceeded maximum budget. Budget 4.00 kB was not met by 794 bytes with a total of 4.79 kB.
+
+
+Γû▓ [WARNING] angular:styles/component:css;0153e8073bdc78861d5d65dd5fd85d6aeb02ed22d0c47d6b50ace0b720981e03;D:/Ai-Powered Resume Optimizer/src/app/features/dashboard/dashboard.component.ts exceeded maximum budget. Budget 4.00 kB was not met by 1.31 kB with a total of 5.31 kB.
+
+
+Γû▓ [WARNING] Module 'core-js/modules/es.promise.js' used by 'node_modules/canvg/lib/index.es.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Γû▓ [WARNING] Module 'core-js/modules/es.string.match.js' used by 'node_modules/canvg/lib/index.es.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Γû▓ [WARNING] Module 'core-js/modules/es.string.replace.js' used by 'node_modules/canvg/lib/index.es.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Γû▓ [WARNING] Module 'core-js/modules/es.string.starts-with.js' used by 'node_modules/canvg/lib/index.es.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Γû▓ [WARNING] Module 'core-js/modules/es.array.iterator.js' used by 'node_modules/canvg/lib/index.es.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Γû▓ [WARNING] Module 'core-js/modules/web.dom-collections.iterator.js' used by 'node_modules/canvg/lib/index.es.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Γû▓ [WARNING] Module 'core-js/modules/es.array.reduce.js' used by 'node_modules/canvg/lib/index.es.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Γû▓ [WARNING] Module 'core-js/modules/es.string.ends-with.js' used by 'node_modules/canvg/lib/index.es.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Γû▓ [WARNING] Module 'core-js/modules/es.string.split.js' used by 'node_modules/canvg/lib/index.es.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Γû▓ [WARNING] Module 'raf' used by 'node_modules/canvg/lib/index.es.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Γû▓ [WARNING] Module 'core-js/modules/es.string.trim.js' used by 'node_modules/canvg/lib/index.es.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Γû▓ [WARNING] Module 'rgbcolor' used by 'node_modules/canvg/lib/index.es.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Γû▓ [WARNING] Module 'core-js/modules/es.array.index-of.js' used by 'node_modules/canvg/lib/index.es.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Γû▓ [WARNING] Module 'core-js/modules/es.string.includes.js' used by 'node_modules/canvg/lib/index.es.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Γû▓ [WARNING] Module 'core-js/modules/es.array.reverse.js' used by 'node_modules/canvg/lib/index.es.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Γû▓ [WARNING] Module 'core-js/modules/es.regexp.to-string.js' used by 'node_modules/canvg/lib/index.es.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Γû▓ [WARNING] Module 'html2canvas' used by 'src/app/features/dashboard/dashboard.component.ts' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Output location: D:\Ai-Powered Resume Optimizer\dist\ai-resume-optimizer
+
